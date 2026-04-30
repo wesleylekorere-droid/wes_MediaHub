@@ -15,3 +15,19 @@ git push origin master
 where master is referencing the default branch where work will be saved
 https://github.com/wesleylekorere-droid/wes_MediaHub.git
 https://github.com/wesleylekorere-droid/wes_MediaHub.git
+
+### INCASE THE PUSH DOESNT WORK BASED OF PERMISSION
+ -gh auth logout
+ -gh auth login 
+   -requires your personal token
+
+after login proceed to do push 
+
+### to get project on a new device
+- select project saving location - open terminal here
+- git clone linktorepo
+
+### update project
+-git add .
+-git commit -m "commit msg here"
+-git push -u origin master/main
