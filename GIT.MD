@@ -31,3 +31,8 @@ after login proceed to do push
 -git add .
 -git commit -m "commit msg here"
 -git push -u origin master/main
+
+### TO REMOVE ITEMS ALREADY PUSHED B4 .GITIGNORE
+- git rm --cached .env
+- git commit -m"add message"
+- git push origin master
